@@ -5,37 +5,60 @@
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: 18px 24px;
-  background: rgba(255, 255, 255, 0.92);
-  backdrop-filter: blur(14px);
-  border-bottom: 1px solid rgba(15, 23, 42, 0.08);
-  box-shadow: 0 10px 40px rgba(15, 23, 42, 0.08);
+  padding: 16px 24px;
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(20px);
+  border-bottom: 1px solid rgba(15, 23, 42, 0.06);
+  box-shadow: 0 20px 60px rgba(15, 23, 42, 0.08);
+  animation: slideInLeft 0.5s ease;
 }
+
 .brand {
   text-decoration: none;
-  color: #0f172a;
+  color: #0f766e;
   font-weight: 800;
-  font-size: 1.15rem;
-  letter-spacing: 0.02em;
+  font-size: 1.3rem;
+  letter-spacing: 0.05em;
+  background: linear-gradient(135deg, #0f766e 0%, #115e59 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  transition: transform 0.3s ease;
 }
+
+.brand:hover {
+  transform: scale(1.05);
+}
+
 .actions {
   display: flex;
-  gap: 14px;
+  gap: 20px;
   align-items: center;
 }
+
 .actions span {
   color: #475569;
   font-size: 0.95rem;
+  font-weight: 500;
 }
+
 button {
   border: 0;
-  background: #0f766e;
+  background: linear-gradient(135deg, #0f766e 0%, #115e59 100%);
   color: #fff;
-  padding: 10px 16px;
+  padding: 10px 20px;
   border-radius: 999px;
   cursor: pointer;
-  transition: background 0.2s ease;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(15, 118, 110, 0.2);
+  font-weight: 600;
 }
+
 button:hover {
-  background: #115e59;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 25px rgba(15, 118, 110, 0.35);
+}
+
+button:active {
+  transform: translateY(0);
 }

@@ -1,1 +1,24 @@
-.toast { background:#dcfce7; color:#14532d; padding:10px; border-radius:8px; }
+.toast {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  padding: 16px 20px;
+  background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+  color: #ecfdf5;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(16, 185, 129, 0.3);
+  animation: slideInRight 0.4s ease;
+  font-weight: 600;
+  z-index: 100;
+  max-width: 300px;
+  word-wrap: break-word;
+  border-left: 4px solid #ecfdf5;
+}
+
+@media (max-width: 640px) {
+  .toast {
+    bottom: 16px;
+    right: 16px;
+    left: 16px;
+  }
+}

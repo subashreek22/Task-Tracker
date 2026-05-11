@@ -1,1 +1,13 @@
-.loader { padding:12px; text-align:center; color:#14532d; font-weight:600; }
+.loader {
+  padding: 16px;
+  text-align: center;
+  color: #0f766e;
+  font-weight: 600;
+  font-size: 1.1rem;
+  animation: pulse 1.5s ease-in-out infinite;
+}
+
+.loader::after {
+  content: '';
+  animation: fadeIn 0.6s ease-in-out infinite;
+}
