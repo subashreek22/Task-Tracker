@@ -1,0 +1,45 @@
+<h2>Tasks</h2>
+
+@if (loading) {
+  <p>Loading tasks...</p>
+}
+
+<section class="filters">
+  <input
+    [(ngModel)]="search"
+    (ngModelChange)="onSearchChange()"
+    placeholder="Search tasks"
+  />
+
+  <select [(ngModel)]="priority" (ngModelChange)="onFilterChange()">
+    <option value="">All Priorities</option>
+    <option value="High">High</option>
+    <option value="Medium">Medium</option>
+    <option value="Low">Low</option>
+  </select>
+
+  <select [(ngModel)]="status" (ngModelChange)="onFilterChange()">
+    <option value="">All Status</option>
+    <option value="To-do">To-do</option>
+    <option value="In Progress">In Progress</option>
+    <option value="Done">Done</option>
+  </select>
+
+  <select [(ngModel)]="sortBy" (ngModelChange)="onFilterChange()">
+    <option value="createdAt">Created Date</option>
+    <option value="dueDate">Due Date</option>
+    <option value="priority">Priority</option>
+  </select>
+
+  <button (click)="resetFilters()">Show All</button>
+</section>
+
+@if (error) {
+  <p class="error">{{ error }}</p>
+}
+
+<app-task-list
+  [tasks]="tasks"
+  [emptyMessage]="emptyMessage"
+  (deleteTask)="deleteTask($event)"
+/>

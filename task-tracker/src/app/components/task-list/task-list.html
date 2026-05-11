@@ -1,0 +1,6 @@
+<section *ngIf="tasks.length; else empty" class="grid">
+  <app-task-card *ngFor="let task of tasks" [task]="task" (delete)="deleteTask.emit($event)" />
+</section>
+<ng-template #empty>
+  <div class="empty">{{ emptyMessage }}</div>
+</ng-template>

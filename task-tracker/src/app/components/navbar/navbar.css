@@ -1,0 +1,41 @@
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 24px;
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(14px);
+  border-bottom: 1px solid rgba(15, 23, 42, 0.08);
+  box-shadow: 0 10px 40px rgba(15, 23, 42, 0.08);
+}
+.brand {
+  text-decoration: none;
+  color: #0f172a;
+  font-weight: 800;
+  font-size: 1.15rem;
+  letter-spacing: 0.02em;
+}
+.actions {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+}
+.actions span {
+  color: #475569;
+  font-size: 0.95rem;
+}
+button {
+  border: 0;
+  background: #0f766e;
+  color: #fff;
+  padding: 10px 16px;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+button:hover {
+  background: #115e59;
+}

@@ -1,0 +1,29 @@
+<div class="auth-card">
+  <h2>Register</h2>
+  <form [formGroup]="form" (ngSubmit)="submit()">
+    <input formControlName="name" placeholder="Name" />
+    <small class="error" *ngIf="form.controls.name.touched && form.controls.name.errors?.['required']">
+      Name is required.
+    </small>
+
+    <input formControlName="email" placeholder="Email" />
+    <small class="error" *ngIf="form.controls.email.touched && form.controls.email.errors?.['required']">
+      Email is required.
+    </small>
+    <small class="error" *ngIf="form.controls.email.touched && form.controls.email.errors?.['email']">
+      Enter a valid email address.
+    </small>
+
+    <input type="password" formControlName="password" placeholder="Password" />
+    <small class="error" *ngIf="form.controls.password.touched && form.controls.password.errors?.['required']">
+      Password is required.
+    </small>
+    <small class="error" *ngIf="form.controls.password.touched && form.controls.password.errors?.['minlength']">
+      Password should have at least 6 characters.
+    </small>
+
+    <button type="submit">Register</button>
+  </form>
+  <p class="error" *ngIf="error">{{ error }}</p>
+  <a routerLink="/login">Already have an account?</a>
+</div>

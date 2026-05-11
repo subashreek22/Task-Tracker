@@ -1,0 +1,47 @@
+.dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 18px;
+  flex-wrap: wrap;
+}
+.dashboard-header h2 {
+  margin: 0;
+  font-size: 1.75rem;
+  letter-spacing: -0.03em;
+}
+.refresh-btn {
+  border: 0;
+  background: #0f766e;
+  color: #fff;
+  padding: 12px 18px;
+  border-radius: 14px;
+  cursor: pointer;
+}
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 18px;
+}
+article {
+  background: linear-gradient(180deg, #ffffff, #ecfdf5);
+  padding: 24px;
+  border-radius: 24px;
+  box-shadow: 0 24px 60px rgba(15, 23, 42, 0.08);
+  border: 1px solid rgba(15, 23, 42, 0.06);
+}
+article h3 {
+  margin: 0 0 10px;
+  color: #475569;
+  font-size: 1rem;
+}
+article p {
+  font-size: 2.2rem;
+  margin: 0;
+  color: #0f766e;
+}
+.error {
+  color: #dc2626;
+  margin-bottom: 12px;
+}

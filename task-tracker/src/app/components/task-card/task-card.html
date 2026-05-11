@@ -1,0 +1,20 @@
+<div class="card">
+  <div class="card-header">
+    <h3>{{ task.title }}</h3>
+    <div class="chips">
+      <span class="chip priority">{{ task.priority }}</span>
+      <span class="chip status">{{ task.status }}</span>
+    </div>
+  </div>
+
+  <p class="body">{{ task.description }}</p>
+
+  <div class="meta">
+    <span class="due">Due {{ task.dueDate | date:'mediumDate' }}</span>
+    <div class="row">
+      <a [routerLink]="['/tasks', task.id]" class="link">View</a>
+      <a [routerLink]="['/tasks/edit', task.id]" class="link">Edit</a>
+      <button type="button" (click)="delete.emit(task.id)">Delete</button>
+    </div>
+  </div>
+</div>

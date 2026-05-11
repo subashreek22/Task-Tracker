@@ -1,0 +1,27 @@
+<form [formGroup]="form" (ngSubmit)="submit()" class="form">
+  <input formControlName="title" placeholder="Title" />
+  <small class="error" *ngIf="form.controls.title.touched && form.controls.title.errors?.['required']">
+    Title is required.
+  </small>
+  <small class="error" *ngIf="form.controls.title.touched && form.controls.title.errors?.['maxlength']">
+    Title must be at most 200 characters.
+  </small>
+
+  <textarea formControlName="description" placeholder="Description"></textarea>
+  <small class="hint">Description is optional.</small>
+
+  <select formControlName="priority">
+    <option>High</option><option>Medium</option><option>Low</option>
+  </select>
+
+  <select formControlName="status">
+    <option>To-do</option><option>In Progress</option><option>Done</option>
+  </select>
+
+  <input type="date" formControlName="dueDate" />
+  <small class="error" *ngIf="form.controls.dueDate.touched && form.controls.dueDate.errors?.['required']">
+    Due date is required.
+  </small>
+
+  <button type="submit">{{ submitLabel }}</button>
+</form>

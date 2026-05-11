@@ -1,0 +1,72 @@
+.card {
+  background: #fff;
+  border-radius: 24px;
+  padding: 26px;
+  box-shadow: 0 24px 70px rgba(15, 23, 42, 0.08);
+}
+.detail-header {
+  display: flex;
+  justify-content: space-between;
+  gap: 18px;
+  align-items: flex-start;
+  flex-wrap: wrap;
+}
+.detail-header h2 {
+  margin: 0;
+  font-size: 1.7rem;
+  color: #111827;
+}
+.body {
+  color: #475569;
+  margin: 10px 0 0;
+  line-height: 1.7;
+}
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 10px;
+}
+.chip {
+  display: inline-flex;
+  align-items: center;
+  padding: 8px 14px;
+  border-radius: 999px;
+  font-size: 0.85rem;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+.chip.priority {
+  color: #0f766e;
+  background: #d8f7ef;
+}
+.chip.status {
+  color: #1d4ed8;
+  background: #dbeafe;
+}
+.meta {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+  align-items: center;
+  margin: 20px 0;
+  color: #475569;
+}
+.badge {
+  background: #fde68a;
+  color: #92400e;
+  padding: 6px 12px;
+  border-radius: 999px;
+  font-weight: 700;
+}
+.button-link {
+  color: #0f766e;
+  text-decoration: none;
+  font-weight: 700;
+  background: #ecfdf5;
+  padding: 10px 16px;
+  border-radius: 14px;
+}
+.button-link:hover {
+  background: #d1fae5;
+}

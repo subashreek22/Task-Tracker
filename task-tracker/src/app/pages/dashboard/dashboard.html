@@ -1,0 +1,12 @@
+<div class="dashboard-header">
+  <h2>Dashboard</h2>
+  <button class="refresh-btn" (click)="loadStats()">Refresh Counts</button>
+</div>
+<p *ngIf="loading">Loading dashboard...</p>
+<p class="error" *ngIf="error">{{ error }}</p>
+<section class="cards">
+  <article><h3>Total Tasks</h3><p>{{ stats.total }}</p></article>
+  <article><h3>Completed Tasks</h3><p>{{ stats.completed }}</p></article>
+  <article><h3>Pending Tasks</h3><p>{{ stats.pending }}</p></article>
+  <article><h3>High Priority Tasks</h3><p>{{ stats.highPriority }}</p></article>
+</section>

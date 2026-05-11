@@ -1,0 +1,31 @@
+@if (vm$ | async; as vm) {
+  @if (vm.loading) {
+    <p>Loading task...</p>
+  }
+
+  @if (vm.error) {
+    <p class="error">{{ vm.error }}</p>
+  }
+
+  <div *ngIf="vm.task && !vm.loading" class="card">
+    <div class="detail-header">
+      <div>
+        <h2>{{ vm.task.title }}</h2>
+        <p class="body">{{ vm.task.description }}</p>
+      </div>
+      <div class="chips">
+        <span class="chip priority">{{ vm.task.priority }}</span>
+        <span class="chip status">{{ vm.task.status }}</span>
+      </div>
+    </div>
+
+    <div class="meta">
+      <span>Due: {{ vm.task.dueDate | date:'medium' }}</span>
+      <span *ngIf="isDeadlineNear(vm.task.dueDate)" class="badge">Deadline Soon</span>
+    </div>
+
+    <p>
+      <a [routerLink]="['/tasks/edit', vm.task.id]" class="button-link">Edit Task</a>
+    </p>
+  </div>
+}
